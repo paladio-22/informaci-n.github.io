@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía: Construcción de Software</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .intro {
+            padding: 30px;
+            text-align: center;
+            background: #f8fafc;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .intro p {
+            max-width: 900px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            padding: 40px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .card-header {
+            padding: 20px;
+            color: white;
+            font-weight: 600;
+            font-size: 1.3rem;
+        }
+        
+        .card-content {
+            padding: 20px;
+        }
+        
+        .card-content ul {
+            list-style-type: none;
+        }
+        
+        .card-content li {
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        .card-content li:before {
+            content: "•";
+            color: #2563eb;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        .programacion { background-color: #3b82f6; }
+        .pruebas { background-color: #10b981; }
+        .reutilizables { background-color: #f59e0b; }
+        .control { background-color: #ef4444; }
+        .calidad { background-color: #8b5cf6; }
+        .refactorizacion { background-color: #ec4899; }
+        .integracion { background-color: #06b6d4; }
+        .documentacion { background-color: #84cc16; }
+        .metodologias { background-color: #f97316; }
+        .rad { background-color: #64748b; }
+        
+        .highlight {
+            background-color: #f1f5f9;
+            padding: 3px 6px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+        
+        .conclusion {
+            padding: 40px;
+            text-align: center;
+            background: #1e293b;
+            color: white;
+        }
+        
+        .conclusion h2 {
+            margin-bottom: 20px;
+            font-size: 2rem;
+        }
+        
+        .conclusion p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #f1f5f9;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            header, .intro, .conclusion {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Construcción de Software</h1>
+            <p class="subtitle">Proceso de crear software a partir de especificaciones de diseño mediante codificación, depuración y pruebas</p>
+        </header>
+        
+        <div class="intro">
+            <p>La construcción de software es la fase donde se implementa el código fuente, utilizando prototipos y pruebas para corregir errores. Su objetivo principal es convertir un conjunto de especificaciones de diseño en un software ejecutable que funcione de acuerdo con dichas especificaciones.</p>
+        </div>
+        
+        <div class="grid">
+            <div class="card">
+                <div class="card-header programacion">Programación/Codificación</div>
+                <div class="card-content">
+                    <ul>
+                        <li>Transformar el diseño en código funcional</li>
+                        <li>Escribir, probar y depurar el software</li>
+                        <li>Utilizar lenguajes y herramientas seleccionadas</li>
+                        <li>Asegurar funcionamiento correcto e integrado</li>
+                        <li>Garantizar código eficiente, legible y escalable</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-header pruebas">Pruebas de Software</div>
+                <div class="card-content">
+                    <ul>
+                        <li><span class="highlight">Pruebas unitarias:</span> Comportamiento de componentes individuales</li>
+                        <li><span class="highlight">Pruebas de integración:</span> Evaluación de componentes en conjunto</li>
+                        <li><span class="highlight">Pruebas de sistema:</span> Validación del sistema completo</li>
+                        <li><span class="highlight">Pruebas de aceptación:</span> Cumplimiento de expectativas del usuario</li>
+                        <li>Idealmente se escriben antes del código (TDD)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-header reutilizables">Componentes Reutilizables</div>
+                <div class="card-content">
+                    <ul>
+                        <li>Crear bibliotecas y componentes reutilizables</li>
+                        <li>Promover la modularidad</li>
+                        <li>Bajo acoplamiento y alta cohesión</li>
+                        <li>Acelerar el proceso de desarrollo</li>
+                        <li>Facilitar mantenimiento y actualizaciones</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-header control">Control de Versiones</div>
+                <div class="card-content">
+                    <ul>
+                        <li>Controlar y almacenar cambios del código fuente</li>
+                        <li>Gestión de correcciones y versiones</li>
+                        <li>Herramientas como Git y Subversion</li>
+                        <li>Facilita el trabajo colaborativo</li>
+                        <li>Permite seguimiento de cambios históricos</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-header calidad">Calidad del Código</div>
+                <div class="card-content">
+                    <ul>
+                        <li>Seguir buenas prácticas de programación</li>
+                        <li>Establecer estándares de codificación</li>
+                        <li>Garantizar código legible y comprensible</li>
+                        <li>Facilitar el mantenimiento futuro</li>
+                        <li>Uso de herramientas como SonarQube</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-header refactorizacion">Refactorización</div>
+                <div class="card-content">
+                    <ul>
+                        <li>Mejorar continuamente el diseño del sistema</li>
+                        <li>Recodificar para minimizar código duplicado</li>
+                        <li>Eliminar código ineficiente</li>
+                        <li>Mantener la funcionalidad existente</li>
+                        <li>Mejorar estructura sin alterar comportamiento</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-header integracion">Integración Continua</div>
+                <div class="card-content">
+                    <ul>
+                        <li>Ensamblar código producido varias veces al día</li>
+                        <li>Detectar errores de integración tempranamente</li>
+                        <li>Automatizar procesos de build y testing</li>
+                        <li>Facilitar la detección de conflictos</li>
+                        <li>Mejorar la calidad del software</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-header documentacion">Documentación</div>
+                <div class="card-content">
+                    <ul>
+                        <li>Documentar detalles relevantes del proceso</li>
+                        <li>Diagramas de clases, actividades y secuencias</li>
+                        <li>Diagramas de despliegue</li>
+                        <li>Facilitar mantenimiento y actualizaciones</li>
+                        <li>Debe ser significativa pero no excesiva</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-header metodologias">Metodologías Ágiles</div>
+                <div class="card-content">
+                    <ul>
+                        <li>Proceso iterativo e incremental</li>
+                        <li>Adaptabilidad a cambios de requisitos</li>
+                        <li>Entrega frecuente de software funcional</li>
+                        <li>XP: Diseño sencillo, testing, refactorización</li>
+                        <li>Scrum: Sprints, roles definidos, reuniones</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-header rad">Desarrollo Rápido (RAD)</div>
+                <div class="card-content">
+                    <ul>
+                        <li>Construcción rápida de aplicaciones</li>
+                        <li>Uso de prototipos iterativos</li>
+                        <li>Reutilización de componentes existentes</li>
+                        <li>Creación de nuevos componentes reutilizables</li>
+                        <li>Uso de herramientas automáticas</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="conclusion">
+            <h2>En Resumen</h2>
+            <p>La construcción de software es una fase fundamental que va más allá de la simple escritura de código, abarcando prácticas y métodos que garantizan la calidad, funcionalidad y mantenibilidad del producto final.</p>
+        </div>
+        
+        <footer>
+            <p>Infografía sobre Construcción de Software - Basada en el documento proporcionado</p>
+        </footer>
+    </div>
+</body>
+</html>
